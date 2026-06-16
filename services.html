@@ -5,150 +5,205 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Services – G Tech CCTV Solutions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-<div class="topbar">
-  <div class="topbar-inner">
-    <div class="topbar-left"><span>📞 Call: <a href="tel:+918890977017">8890977017</a></span><span>📧 <a href="mailto:Guleriyatrading@gmail.com">Guleriyatrading@gmail.com</a></span></div>
-    <div class="topbar-right"><a href="https://wa.me/918890977017" target="_blank" class="topbar-wa">💬 WhatsApp Us</a></div>
+
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})" id="scrollTopBtn"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="waFloat"><div class="wa-tooltip">WhatsApp Us</div><a href="https://wa.me/918890977017?text=Hello%20G%20Tech%2C%20I%20need%20information%20about%20your%20services." target="_blank" class="wa-main"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
+
+<!-- UPPER HEADER -->
+<div class="upperheader">
+  <div class="container">
+    <div class="upperheader-box">
+      <div class="socialmedia-upper">
+        <a href="tel:+918890977017"><i class="fa-solid fa-phone"></i>Call: 8890977017</a>
+        <a href="mailto:Guleriyatrading@gmail.com"><i class="fa-regular fa-envelope"></i>Guleriyatrading@gmail.com</a>
+      </div>
+      <div class="socialmedia-upper">
+        <a href="https://wa.me/918890977017" target="_blank"><i class="fa-brands fa-whatsapp"></i>WhatsApp Us</a>
+      </div>
+    </div>
   </div>
 </div>
+
+<!-- NAVBAR -->
 <header class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="index.html" class="logo">
-      <div class="logo-icon"><svg width="32" height="32" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><circle cx="18" cy="18" r="10" stroke="#38bdf8" stroke-width="1.8"/><circle cx="18" cy="18" r="4" fill="#38bdf8"/><line x1="22" y1="14" x2="27" y2="9" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-      <div class="logo-text"><span class="logo-main">G Tech</span><span class="logo-sub">CCTV Solutions</span></div>
-    </a>
-    <nav class="nav-links" id="navLinks">
-      <a href="index.html">Home</a><a href="services.html" class="active">Services</a><a href="products.html">Shop Online</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
-    </nav>
-    <a href="tel:+918890977017" class="btn-call">📞 8890977017</a>
-    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  <button class="hamburger" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+  <a href="index.html" class="logo-wrap">
+    <div class="logo-icon">
+      <svg width="26" height="26" viewBox="0 0 36 36" fill="none">
+        <circle cx="18" cy="18" r="12" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="18" cy="18" r="5" fill="#38bdf8"/>
+        <line x1="23" y1="13" x2="29" y2="7" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="logo-text"><span class="logo-main">G Tech</span><span class="logo-sub">CCTV Solutions</span></div>
+  </a>
+  <nav class="menu" id="navMenu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <a href="tel:+918890977017" style="background:#16a34a;color:#fff;padding:.5rem 1.1rem;border-radius:6px;font-weight:700;font-size:.85rem;display:inline-flex;align-items:center;gap:.4rem;text-decoration:none"><i class="fa fa-phone"></i>8890977017</a>
   </div>
 </header>
 
-<section class="page-hero">
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="eyebrow">What We Offer</div>
+  <h1>Our Services</h1>
+  <p>End-to-end security solutions — from consultation and installation to ongoing support and maintenance.</p>
+</div>
+
+<!-- SERVICES GRID -->
+<div style="background:#fafafa;padding:4rem 0">
   <div class="container">
-    <div class="eyebrow">What We Offer</div>
-    <h1>Our Services</h1>
-    <p>End-to-end security solutions — from consultation and installation to ongoing support and maintenance.</p>
-  </div>
-</section>
+    <div class="svc-grid">
 
-<section class="section-pad">
-  <div class="container">
-    <div class="services-big-grid">
-
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="combo_1.jpg" alt="CCTV Installation"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">📷</div>
-          <h3>CCTV Installation</h3>
-          <p>Professional installation of HD and 4K CCTV cameras for homes, offices, shops, and industrial properties. We handle site survey, cable routing, camera mounting, and DVR/NVR configuration — all in one visit.</p>
-          <ul><li>✓ HD, Full HD & 4K cameras</li><li>✓ Indoor & outdoor installation</li><li>✓ Night vision setup</li><li>✓ Mobile viewing configuration</li><li>✓ Free site survey</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Book Installation</a>
+      <div class="svc-card">
+        <div class="svc-img"><img src="combo_1.jpg" alt="CCTV Installation"/></div>
+        <div class="svc-body">
+          <span class="svc-num">01</span>
+          <h3>CCTV & IP Camera Installation</h3>
+          <p>High-resolution security camera systems with remote mobile monitoring and night vision for 24/7 safety. We handle site survey, cable routing, and full configuration.</p>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Free on-site survey</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>HD, Full HD & 4K cameras</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Night vision setup</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Mobile viewing configuration</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Get Quote</a>
         </div>
       </div>
 
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="outdoor_2.jpg" alt="IP Camera"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">🌐</div>
-          <h3>IP Camera Systems</h3>
-          <p>Advanced IP-based camera solutions using NVR systems. Perfect for large properties requiring high-resolution recording and remote access via internet. Supports PoE (Power over Ethernet) for clean installation.</p>
-          <ul><li>✓ 4MP / 8MP / 4K IP cameras</li><li>✓ NVR setup & configuration</li><li>✓ PoE switch installation</li><li>✓ Remote access setup</li><li>✓ Cloud storage option</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Get Quote</a>
-        </div>
-      </div>
-
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="hikvision_1.jpg" alt="Video Door Phone"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">🔔</div>
-          <h3>Video Door Phone</h3>
-          <p>See and speak with visitors at your door without opening it. Our video door phone systems include a weatherproof outdoor camera unit and indoor monitor. Ideal for apartments, homes, and offices.</p>
-          <ul><li>✓ HD video & two-way audio</li><li>✓ Night vision outdoor unit</li><li>✓ Indoor 7" monitor</li><li>✓ Multi-apartment support</li><li>✓ Mobile app integration</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Get Quote</a>
-        </div>
-      </div>
-
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="install_1.jpg" alt="Access Control"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">🔐</div>
+      <div class="svc-card">
+        <div class="svc-img"><img src="outdoor_2.jpg" alt="Access Control"/></div>
+        <div class="svc-body">
+          <span class="svc-num">02</span>
           <h3>Access Control Systems</h3>
-          <p>Control who enters your premises using biometric fingerprint scanners, RFID card readers, or PIN-based systems. Ideal for offices, factories, warehouses, and residential societies.</p>
-          <ul><li>✓ Biometric fingerprint access</li><li>✓ RFID card/fob systems</li><li>✓ Electric door locks</li><li>✓ Attendance management</li><li>✓ Software & reporting</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Get Quote</a>
+          <p>Biometric, RFID, and facial recognition setups to manage and restrict unauthorized entry to offices, factories, warehouses, and residential societies.</p>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Biometric fingerprint access</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>RFID card/fob systems</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Electric door locks</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Attendance management</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Get Quote</a>
         </div>
       </div>
 
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="outdoor_1.jpg" alt="Fire Alarm"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">🚨</div>
+      <div class="svc-card">
+        <div class="svc-img"><img src="hikvision_1.jpg" alt="Video Door Phone"/></div>
+        <div class="svc-body">
+          <span class="svc-num">03</span>
+          <h3>Video Door Phone</h3>
+          <p>Smart visual intercom systems to screen visitors at your doorstep with clear video and audio. Ideal for homes, apartments, offices, and commercial buildings.</p>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>HD video & two-way audio</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Night vision outdoor unit</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Indoor 7" monitor</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Mobile app integration</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-img"><img src="outdoor_3.jpg" alt="Fire Alarm"/></div>
+        <div class="svc-body">
+          <span class="svc-num">04</span>
           <h3>Fire Alarm Systems</h3>
-          <p>Protect your property with early fire detection systems. We install smoke detectors, heat detectors, manual call points, and alarm panels that comply with Indian fire safety standards.</p>
-          <ul><li>✓ Smoke & heat detectors</li><li>✓ Manual call points</li><li>✓ Fire alarm panels</li><li>✓ Siren & strobe lights</li><li>✓ AMC & maintenance</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Get Quote</a>
+          <p>Early smoke and fire detection sensors to protect your property and loved ones from emergencies. We install complete fire alarm panels compliant with Indian safety standards.</p>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Smoke & heat detectors</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Fire alarm panels</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Siren & strobe lights</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>AMC & maintenance</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Get Quote</a>
         </div>
       </div>
 
-      <div class="sbig-card">
-        <div class="sbig-img"><img src="install_2.jpg" alt="Maintenance"/></div>
-        <div class="sbig-body">
-          <div class="sbig-icon">🔧</div>
-          <h3>AMC & Maintenance</h3>
+      <div class="svc-card">
+        <div class="svc-img"><img src="install_2.jpg" alt="Maintenance"/></div>
+        <div class="svc-body">
+          <span class="svc-num">05</span>
+          <h3>Maintenance & AMC</h3>
           <p>Annual Maintenance Contracts (AMC) to keep your security systems running perfectly year-round. Includes regular inspections, cleaning, software updates, and priority support.</p>
-          <ul><li>✓ Quarterly inspections</li><li>✓ Camera cleaning & alignment</li><li>✓ DVR/NVR health check</li><li>✓ Priority breakdown support</li><li>✓ Free minor repairs</li></ul>
-          <a href="contact.html" class="btn-primary" style="margin-top:1.25rem;display:inline-block;">Book AMC</a>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Quarterly inspections</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Camera cleaning & alignment</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>DVR/NVR health check</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Priority breakdown support</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Book AMC</a>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-img"><img src="install_1.jpg" alt="PoE Network"/></div>
+        <div class="svc-body">
+          <span class="svc-num">06</span>
+          <h3>Network & PoE Setup</h3>
+          <p>Complete network infrastructure setup for IP camera systems including PoE switches, NVR configuration, remote access setup, and cable management for homes and businesses.</p>
+          <ul style="list-style:none;margin-top:.75rem;display:flex;flex-direction:column;gap:.3rem">
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>PoE switch installation</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>NVR/DVR network setup</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Remote internet access</li>
+            <li style="font-size:.83rem;color:#555"><i class="fa fa-check" style="color:#1a73e8;margin-right:.4rem"></i>Cable management</li>
+          </ul>
+          <a href="contact.html" class="product-btn" style="margin-top:1rem;display:inline-block">Get Quote</a>
         </div>
       </div>
 
     </div>
   </div>
-</section>
+</div>
 
-<section class="cta-banner">
+<!-- WHY US STRIP -->
+<div class="info-section">
+  <div class="info-item"><div class="info-icon"><i class="fa fa-tools"></i></div><div class="info-text"><h4>Free Installation</h4><p>Professional setup at your location</p></div></div>
+  <div class="info-item"><div class="info-icon"><i class="fa fa-shield-alt"></i></div><div class="info-text"><h4>1 Year Warranty</h4><p>On all products & installation</p></div></div>
+  <div class="info-item"><div class="info-icon"><i class="fa fa-mobile-alt"></i></div><div class="info-text"><h4>Live Mobile View</h4><p>Watch cameras from anywhere</p></div></div>
+  <div class="info-item"><div class="info-icon"><i class="fa fa-headset"></i></div><div class="info-text"><h4>24/7 Support</h4><p>Call or WhatsApp anytime</p></div></div>
+</div>
+
+<!-- CTA -->
+<div class="newsletter-section">
   <div class="container">
-    <div class="cta-inner">
-      <div class="cta-text"><h2>Ready to Get Started?</h2><p>Call us or fill the form — free consultation, no obligation.</p></div>
-      <div class="cta-btns">
-        <a href="contact.html" class="btn-primary">Get Free Quote</a>
-        <a href="tel:+918890977017" class="btn-call-white">📞 8890977017</a>
+    <div class="newsletter-inner">
+      <div>
+        <h3>Ready to Get Started?</h3>
+        <p>Call us or fill the form — free consultation, no obligation.</p>
+      </div>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="contact.html" style="display:inline-block;background:#fff;color:#1a73e8;padding:.85rem 2rem;border-radius:6px;font-weight:700;font-size:.92rem;text-decoration:none">Get Free Quote</a>
+        <a href="tel:+918890977017" style="display:inline-block;color:#fff;padding:.85rem 2rem;border-radius:6px;font-weight:600;font-size:.92rem;border:1.5px solid rgba(255,255,255,.4);text-decoration:none"><i class="fa fa-phone"></i> 8890977017</a>
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand"><div class="footer-logo"><svg width="28" height="28" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><circle cx="18" cy="18" r="10" stroke="#38bdf8" stroke-width="1.8"/><circle cx="18" cy="18" r="4" fill="#38bdf8"/></svg><div><span class="fl-main">G Tech</span><span class="fl-sub">CCTV Solutions</span></div></div><p>Professional CCTV solutions for homes and businesses across Rajasthan.</p></div>
-      <div class="footer-links"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Shop Online</a><a href="contact.html">Contact Us</a></div>
-      <div class="footer-links"><h4>Services</h4><a href="services.html">CCTV Installation</a><a href="services.html">IP Camera</a><a href="services.html">Video Door Phone</a><a href="services.html">Access Control</a></div>
-      <div class="footer-contact"><h4>Contact</h4><p>📞 <a href="tel:+918890977017">8890977017</a></p><p>📧 Guleriyatrading@gmail.com</p><p>📍 Kuchaman City, Rajasthan</p><p>🕐 Mon–Sat: 9am – 7pm</p></div>
-    </div>
-    <div class="footer-bottom"><p>© 2024 G Tech CCTV Solutions. All rights reserved.</p></div>
+<!-- FOOTER -->
+<footer class="custom-footer">
+  <div class="footer-top container">
+    <div class="footer-col"><h4>G Tech CCTV</h4><p>Your Trusted Security Partner. Professional CCTV solutions across Rajasthan since 2019.</p><div class="social-icons"><a href="#" class="icons facebook"><i class="fab fa-facebook-f"></i></a><a href="#" class="icons instagram"><i class="fab fa-instagram"></i></a><a href="https://wa.me/918890977017" class="icons whatsapp"><i class="fab fa-whatsapp"></i></a></div></div>
+    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div class="footer-col"><h4>Our Services</h4><ul><li><a href="services.html">CCTV Installation</a></li><li><a href="services.html">Access Control</a></li><li><a href="services.html">Video Door Phone</a></li><li><a href="services.html">Fire Alarm Systems</a></li><li><a href="services.html">Maintenance & AMC</a></li></ul></div>
+    <div class="footer-col contact-us"><h4>Contact</h4><a href="tel:+918890977017"><i class="fa fa-phone"></i>+91 8890977017</a><a href="mailto:Guleriyatrading@gmail.com"><i class="fa fa-envelope"></i>Guleriyatrading@gmail.com</a><a><i class="fa fa-location-dot"></i>Kuchaman City, Rajasthan</a><a><i class="fa fa-clock"></i>Mon–Sat: 9am – 7pm</a></div>
   </div>
+  <div class="footer-bottom"><p>© 2024 G Tech CCTV Solutions. All rights reserved.</p></div>
 </footer>
+
 <script src="products-data.js"></script>
 <script src="main.js"></script>
-<style>
-.services-big-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 2rem; }
-.sbig-card { display: flex; gap: 1.75rem; background: var(--bg); border: 1.5px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: box-shadow .25s, border-color .25s; }
-.sbig-card:hover { box-shadow: var(--shadow-lg); border-color: var(--accent); }
-.sbig-img { width: 180px; flex-shrink: 0; }
-.sbig-img img { width: 100%; height: 100%; object-fit: cover; }
-.sbig-body { padding: 1.5rem 1.5rem 1.5rem 0; }
-.sbig-icon { font-size: 1.75rem; margin-bottom: .5rem; }
-.sbig-body h3 { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 800; color: var(--navy); margin-bottom: .5rem; }
-.sbig-body p { font-size: .875rem; color: var(--muted); margin-bottom: .75rem; line-height: 1.7; }
-.sbig-body ul { list-style: none; display: flex; flex-direction: column; gap: .2rem; }
-.sbig-body ul li { font-size: .82rem; color: var(--text); }
-@media(max-width:700px) { .services-big-grid { grid-template-columns: 1fr; } .sbig-card { flex-direction: column; } .sbig-img { width: 100%; height: 180px; } }
-</style>
 </body>
 </html>
