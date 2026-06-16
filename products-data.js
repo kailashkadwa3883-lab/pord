@@ -483,6 +483,267 @@ const PRODUCTS = [
       { label: "Protocol", value: "ONVIF Compatible" }
     ],
     inBox: ["1x Box Camera", "Power Adapter", "User Manual", "Warranty Card"]
+  }  ,
+  {
+    id: 15,
+    name: "CP-UNW-HPU8H2-96",
+    brand: "CP Plus",
+    category: "switch",
+    tag: "PoE Switch",
+    tagColor: "#1565c0",
+    subtitle: "10 Port Switch – 8 PoE + 2 Uplink Ports",
+    image: "switch_8port.png",
+    images: ["switch_8port.png", "switch_16port.png", "switch_4port.png"],
+    shortDesc: "10 Port PoE Switch — 8 PoE ports, 250m transmission, Plug & Play.",
+    description: "The CP-UNW-HPU8H2-96 is a 10-port PoE network switch with 8 PoE-enabled RJ-45 ports and 2 uplink ports. Supports extended transmission up to 250 metres at 10 Mbps, making it ideal for IP camera installations without long cable runs to a central NVR.",
+    highlights: [
+      "8 PoE Ports (10/100 Mbps Each)",
+      "2 Uplink Ports (10/100 Mbps)",
+      "250 Mtr. Extended Transmission",
+      "IEEE 802.3af/at PoE Standard",
+      "Plug-and-Play – No Configuration",
+      "Wall-mount / Desktop Install"
+    ],
+    specs: [
+      { label: "Model", value: "CP-UNW-HPU8H2-96" },
+      { label: "Total Ports", value: "10 Ports" },
+      { label: "PoE Ports", value: "Port 1–8: 8x RJ-45 10/100 Mbps (PoE)" },
+      { label: "Uplink Ports", value: "Port 9–10: 2x RJ-45 10/100 Mbps" },
+      { label: "Max PoE Budget", value: "96 Watts Total" },
+      { label: "Transmission Distance", value: "Up to 250 Mtr. (10 Mbps mode)" },
+      { label: "Standards", value: "IEEE802.3, IEEE802.3u, IEEE802.3x" },
+      { label: "Installation", value: "Wall-mounting / Desktop / Plug-and-play" }
+    ],
+    inBox: ["1x PoE Switch", "Power Adapter", "Mounting Screws", "User Manual"]
+  },
+  {
+    id: 16,
+    name: "CP-DNW-HPU16G2F1-200",
+    brand: "CP Plus",
+    category: "switch",
+    tag: "PoE Switch",
+    tagColor: "#1565c0",
+    subtitle: "19 Port Switch – 16 PoE + 2 Gigabit + 1 SFP Port",
+    image: "switch_16port.png",
+    images: ["switch_16port.png", "switch_8port.png", "switch_4port.png"],
+    shortDesc: "19 Port Managed PoE Switch — 16 PoE, 2 Gigabit, 1 SFP, ESD Protection.",
+    description: "The CP-DNW-HPU16G2F1-200 is a professional 19-port PoE switch designed for large IP camera installations. Features 16 PoE ports at 30W each, 2 Gigabit uplink ports, 1 SFP fibre port, and supports extended 250m transmission. Includes ESD and surge protection for reliable 24/7 operation.",
+    highlights: [
+      "16 PoE Ports – 30W Per Port",
+      "2 Gigabit Uplink Ports",
+      "1 SFP Fibre Port",
+      "250m Extended Transmission",
+      "ESD & Surge Protection",
+      "Kensington Security Slot"
+    ],
+    specs: [
+      { label: "Model", value: "CP-DNW-HPU16G2F1-200" },
+      { label: "Total Ports", value: "19 Ports" },
+      { label: "PoE Ports", value: "16x RJ-45 10/100 Mbps (PoE), Max 30W each" },
+      { label: "Uplink Ports", value: "2x Gigabit RJ-45 + 1x SFP" },
+      { label: "Transmission Distance", value: "0–100m (Standard) / Up to 250m (10 Mbps)" },
+      { label: "Standards", value: "IEEE802.3/802.3u/802.3ab/802.3z/802.3x" },
+      { label: "Protection", value: "ESD and Surge Protection" },
+      { label: "Installation", value: "Wall-mount / Desktop / Kensington Slot / Rack" }
+    ],
+    inBox: ["1x PoE Switch", "Power Adapter", "Rack Mount Kit", "User Manual"]
+  },
+  {
+    id: 17,
+    name: "CP-UNW-HPU4H2-48",
+    brand: "CP Plus",
+    category: "switch",
+    tag: "PoE Switch",
+    tagColor: "#1565c0",
+    subtitle: "6 Port Switch – 4 PoE + 2 Uplink Ports",
+    image: "switch_4port.png",
+    images: ["switch_4port.png", "switch_8port.png", "switch_16port.png"],
+    shortDesc: "6 Port PoE Switch — 4 PoE ports, 250m range, ideal for small setups.",
+    description: "The CP-UNW-HPU4H2-48 is a compact 6-port PoE switch with 4 PoE-enabled ports and 2 uplink ports. Perfect for small IP camera installations at homes or small offices. Supports extended 250m transmission and is completely plug-and-play with no configuration required.",
+    highlights: [
+      "4 PoE Ports (10/100 Mbps Each)",
+      "2 Uplink Ports",
+      "250 Mtr. Extended Transmission",
+      "48W Total PoE Budget",
+      "Compact Desktop Design",
+      "Plug-and-Play Setup"
+    ],
+    specs: [
+      { label: "Model", value: "CP-UNW-HPU4H2-48" },
+      { label: "Total Ports", value: "6 Ports" },
+      { label: "PoE Ports", value: "Port 1–4: 4x RJ-45 10/100 Mbps (PoE)" },
+      { label: "Uplink Ports", value: "Port 5–6: 2x RJ-45 10/100 Mbps" },
+      { label: "Max PoE Budget", value: "48 Watts Total" },
+      { label: "Transmission Distance", value: "Up to 250 Mtr. (10 Mbps mode)" },
+      { label: "Standards", value: "IEEE 802.3, IEEE 802.3u, IEEE 802.3x" },
+      { label: "Installation", value: "Wall-mounting / Desktop / Plug-and-play" }
+    ],
+    inBox: ["1x PoE Switch", "Power Adapter", "Mounting Screws", "User Manual"]
+  },
+  {
+    id: 18,
+    name: "CP-UM64C / CP-UM128C / CP-UM256C",
+    brand: "CP Plus",
+    category: "accessories",
+    tag: "Memory Card",
+    tagColor: "#c62828",
+    subtitle: "Micro SD Card – 64GB / 128GB / 256GB (UHS C10/U3/V30)",
+    image: "sdcard_64gb.png",
+    images: ["sdcard_64gb.png", "sdcard_256gb.png", "sdcard_64gb.png"],
+    shortDesc: "CP Plus Micro SD — High speed surveillance card, 4 types of protection.",
+    description: "CP Plus Surveillance Micro SD Cards are designed for continuous 24/7 recording in CCTV cameras and IP cameras. Available in 64GB, 128GB, and 256GB capacities. Rated UHS Speed Class 3 (U3), Video Speed Class V30, and UHS-I C10 for high-speed HD video recording with superior performance and long service life.",
+    highlights: [
+      "Available in 64GB / 128GB / 256GB",
+      "Speed Rating: C10 / U3 / V30",
+      "4 Types of Protection",
+      "Designed for 24/7 Surveillance",
+      "Compatible with IP & HD Cameras",
+      "Long Service Life"
+    ],
+    specs: [
+      { label: "Model", value: "CP-UM64C / CP-UM128C / CP-UM256C" },
+      { label: "Capacity", value: "64GB / 128GB / 256GB" },
+      { label: "Speed Class", value: "UHS-I C10 / U3 / V30" },
+      { label: "Form Factor", value: "MicroSD (microSDXC)" },
+      { label: "Use Case", value: "CCTV Recording, IP Camera, DVR/NVR" },
+      { label: "Protection", value: "4 Types (Waterproof, Shockproof, X-ray Proof, Temperature)" },
+      { label: "Compatibility", value: "All major IP cameras, DVRs, NVRs, smartphones" }
+    ],
+    inBox: ["1x Micro SD Card", "Warranty Card"]
+  },
+  {
+    id: 19,
+    name: "CP-UM256W",
+    brand: "CP Plus",
+    category: "accessories",
+    tag: "Memory Card",
+    tagColor: "#c62828",
+    subtitle: "256GB Micro SD Card – Wide Temp, V30, A2",
+    image: "sdcard_256gb.png",
+    images: ["sdcard_256gb.png", "sdcard_64gb.png", "sdcard_256gb.png"],
+    shortDesc: "256GB Wide Temp SD — V30/A2 rated, extreme temperature operation.",
+    description: "The CP-UM256W is a 256GB Wide Temperature Micro SD card specifically designed for surveillance cameras in extreme environments. Rated V30, A2, C10, and U3, it delivers fast write speeds for high-resolution video recording. The wide temperature range makes it ideal for outdoor cameras in harsh conditions.",
+    highlights: [
+      "256GB High Capacity",
+      "Wide Temperature Range Operation",
+      "Speed Rating: C10 / U3 / V30 / A2",
+      "4 Types of Protection",
+      "Optimized for Surveillance",
+      "Extreme Weather Resistant"
+    ],
+    specs: [
+      { label: "Model", value: "CP-UM256W" },
+      { label: "Capacity", value: "256GB" },
+      { label: "Speed Class", value: "UHS-I C10 / U3 / V30 / A2" },
+      { label: "Special Feature", value: "Wide Temperature" },
+      { label: "Form Factor", value: "MicroSD (microSDXC)" },
+      { label: "Use Case", value: "Outdoor CCTV, Extreme Environment Cameras" },
+      { label: "Protection", value: "4 Types of Protection" },
+      { label: "Compatibility", value: "All major cameras, DVRs, NVRs" }
+    ],
+    inBox: ["1x Micro SD Card", "Warranty Card"]
+  },
+  {
+    id: 20,
+    name: "CP-EBK-1073-K",
+    brand: "CP Plus",
+    category: "bodycam",
+    tag: "Body Cam",
+    tagColor: "#37474f",
+    subtitle: "2K Body Worn Camera Kit with Docking Station",
+    image: "bodycam_kit.png",
+    images: ["bodycam_kit.png", "bodycam_4mp.png", "docking_station.png"],
+    shortDesc: "2K Body Worn Camera — 4G, WiFi, GPS, 2.4 inch touch screen, 128GB built-in.",
+    description: "The CP-EBK-1073-K is a professional 2K Body Worn Camera Kit ideal for security personnel, law enforcement, and field officers. Features built-in 4G for live video transmission, WiFi for uploading, GPS for live tracking, and front & back dual cameras. The 3050mAh hot-swappable battery ensures uninterrupted recording during long shifts.",
+    highlights: [
+      "2K Resolution Recording",
+      "2.4 inch Color Touch Screen",
+      "Built-in 4G – Live Video Transmission",
+      "Built-in WiFi + GPS Tracking",
+      "Front & Back Dual Cameras",
+      "Hot-swappable 3050mAh Battery",
+      "Up to 256GB Storage (128GB Standard)",
+      "Network PTT Function"
+    ],
+    specs: [
+      { label: "Model", value: "CP-EBK-1073-K" },
+      { label: "Resolution", value: "2K (2560 x 1440)" },
+      { label: "Display", value: "2.4 inch Color Touch Screen" },
+      { label: "Video Compression", value: "H.265, H.264, MP4, TVI" },
+      { label: "Connectivity", value: "Built-in 4G, Built-in WiFi" },
+      { label: "Location", value: "Built-in GPS (Live Tracking)" },
+      { label: "Camera", value: "Front + Back Dual Cameras" },
+      { label: "Battery", value: "3050mAh Hot-swappable Lithium" },
+      { label: "Storage", value: "Up to 256GB (Standard: 128GB Built-in)" },
+      { label: "G-Sensor", value: "Optional G-sensor and Gyro" },
+      { label: "Network PTT", value: "Supported" }
+    ],
+    inBox: ["1x Body Worn Camera", "1x Docking Station", "Power Adapter", "USB Cable", "User Manual", "Warranty Card"]
+  },
+  {
+    id: 21,
+    name: "CP-DDS-N10",
+    brand: "CP Plus",
+    category: "bodycam",
+    tag: "Docking Station",
+    tagColor: "#37474f",
+    subtitle: "10 Port Docking Station for Body Worn Cameras",
+    image: "docking_station.png",
+    images: ["docking_station.png", "bodycam_kit.png", "bodycam_4mp.png"],
+    shortDesc: "10 Port Body Camera Docking Station — simultaneous charge & data transfer.",
+    description: "The CP-DDS-N10 is a 10-port docking station designed for CP Plus body worn cameras. Features cabin-type dock design for secure charging with 1A–1.5A charging current and built-in charging protection. The USB 2.0 HUB enables fast data transfer at over 400MB/min, making it ideal for fleet management of body cameras.",
+    highlights: [
+      "10 Port Simultaneous Charging",
+      "Cabin Type Dock Design",
+      "1A–1.5A Charging with Protection",
+      "USB 2.0 HUB – 400MB/min Transfer",
+      "MTBF ≥ 20,000 Hours",
+      "Ideal for Security Fleet Management"
+    ],
+    specs: [
+      { label: "Model", value: "CP-DDS-N10" },
+      { label: "Ports", value: "10 Port Docking Station" },
+      { label: "Design", value: "Cabin Type Dock" },
+      { label: "Charging Current", value: "1A – 1.5A with Charging Protection" },
+      { label: "Data Transfer", value: "USB 2.0 HUB, ≥ 400 MB/min" },
+      { label: "Reliability", value: "MTBF ≥ 20,000 Hours" },
+      { label: "Compatibility", value: "CP Plus Body Worn Camera Series" }
+    ],
+    inBox: ["1x Docking Station", "Power Adapter", "USB Cable", "User Manual"]
+  },
+  {
+    id: 22,
+    name: "CP-EBC-4413",
+    brand: "CP Plus",
+    category: "bodycam",
+    tag: "Body Cam",
+    tagColor: "#37474f",
+    subtitle: "4MP Body Worn Camera – IP67, Night Vision, 12 Hr Battery",
+    image: "bodycam_4mp.png",
+    images: ["bodycam_4mp.png", "bodycam_kit.png", "docking_station.png"],
+    shortDesc: "4MP Body Camera — 1440P, 58MP photo, 120° wide angle, 10m night vision, IP67.",
+    description: "The CP-EBC-4413 is a rugged 4MP body worn camera with 2560x1440P HD recording capability and 58MP photo capture. Features a 120-degree wide-angle lens, 10-metre night vision, IP67 waterproof rating, and up to 12 hours continuous recording. Auto-overwrites when storage is full, ensuring uninterrupted recording during long shifts.",
+    highlights: [
+      "4MP – 2560 x 1440P HD Recording",
+      "58MP Photo Capture",
+      "120° Wide Angle Lens",
+      "10 Metre Night Vision",
+      "IP67 Waterproof Rating",
+      "12 Hours Continuous Recording",
+      "Auto-Overwrite When Full"
+    ],
+    specs: [
+      { label: "Model", value: "CP-EBC-4413" },
+      { label: "Video Resolution", value: "2560 x 1440P (4MP)" },
+      { label: "Photo Capture", value: "58MP" },
+      { label: "Angle of View", value: "120 Degrees Wide Angle" },
+      { label: "Night Vision", value: "10 Metres IR Night Vision" },
+      { label: "Waterproof", value: "IP67 Rated" },
+      { label: "Battery Life", value: "Up to 12 Hours (720P@30fps)" },
+      { label: "Storage", value: "MicroSD Card (Auto-overwrite when full)" },
+      { label: "Use Case", value: "Security Personnel, Field Officers, Police" }
+    ],
+    inBox: ["1x Body Worn Camera", "Mounting Clip", "USB Charging Cable", "User Manual", "Warranty Card"]
   }
 ];
 
