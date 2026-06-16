@@ -5,107 +5,129 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Contact Us – G Tech CCTV Solutions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-<div class="topbar">
-  <div class="topbar-inner">
-    <div class="topbar-left"><span>📞 Call: <a href="tel:+918890977017">8890977017</a></span><span>📧 <a href="mailto:Guleriyatrading@gmail.com">Guleriyatrading@gmail.com</a></span></div>
-    <div class="topbar-right"><a href="https://wa.me/918890977017" target="_blank" class="topbar-wa">💬 WhatsApp Us</a></div>
-  </div>
-</div>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})" id="scrollTopBtn"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="waFloat"><div class="wa-tooltip">WhatsApp Us</div><a href="https://wa.me/918890977017" target="_blank" class="wa-main"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
+
+<div class="upperheader"><div class="container"><div class="upperheader-box"><div class="socialmedia-upper"><a href="tel:+918890977017"><i class="fa-solid fa-phone"></i>8890977017</a><a href="mailto:Guleriyatrading@gmail.com"><i class="fa-regular fa-envelope"></i>Guleriyatrading@gmail.com</a></div><div class="socialmedia-upper"><a href="https://wa.me/918890977017" target="_blank"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></div></div></div></div>
+
 <header class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="index.html" class="logo">
-      <div class="logo-icon"><svg width="32" height="32" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><circle cx="18" cy="18" r="10" stroke="#38bdf8" stroke-width="1.8"/><circle cx="18" cy="18" r="4" fill="#38bdf8"/><line x1="22" y1="14" x2="27" y2="9" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-      <div class="logo-text"><span class="logo-main">G Tech</span><span class="logo-sub">CCTV Solutions</span></div>
-    </a>
-    <nav class="nav-links" id="navLinks">
-      <a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Shop Online</a><a href="about.html">About Us</a><a href="contact.html" class="active">Contact Us</a>
-    </nav>
-    <a href="tel:+918890977017" class="btn-call">📞 8890977017</a>
-    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-  </div>
+  <button class="hamburger" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+  <a href="index.html" class="logo-wrap"><div class="logo-icon"><svg width="26" height="26" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="#38bdf8" stroke-width="2"/><circle cx="18" cy="18" r="5" fill="#38bdf8"/><line x1="23" y1="13" x2="29" y2="7" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/></svg></div><div class="logo-text"><span class="logo-main">G Tech</span><span class="logo-sub">CCTV Solutions</span></div></a>
+  <nav class="menu" id="navMenu"><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></nav>
+  <div class="nav-actions"><a href="tel:+918890977017" style="background:#16a34a;color:#fff;padding:.5rem 1.1rem;border-radius:6px;font-weight:700;font-size:.85rem;display:inline-flex;align-items:center;gap:.4rem;text-decoration:none"><i class="fa fa-phone"></i>8890977017</a></div>
 </header>
 
-<section class="page-hero">
-  <div class="container">
-    <div class="eyebrow">Get In Touch</div>
-    <h1>Contact Us</h1>
-    <p>Get a free quote, book an installation, or ask any question. We respond within 24 hours.</p>
-  </div>
-</section>
+<div class="page-hero"><div class="eyebrow">Get In Touch</div><h1>Contact Us</h1><p>Have questions or need a quotation? Contact us today — we respond within 24 hours.</p></div>
 
-<section class="section-pad">
+<div style="padding:5rem 0;background:#fafafa">
   <div class="container">
-    <div class="contact-layout">
-      <div class="contact-info-col">
-        <h3>G Tech CCTV Solutions</h3>
-        <p>Whether you need a single camera or a complete security system — we're here to help. Call, WhatsApp, or fill the form.</p>
-        <div class="contact-cards">
-          <a href="tel:+918890977017" class="contact-card"><div class="cc-icon">📞</div><div><strong>Call / WhatsApp</strong><span>+91 88909 77017</span></div></a>
-          <a href="mailto:Guleriyatrading@gmail.com" class="contact-card"><div class="cc-icon">📧</div><div><strong>Email</strong><span>Guleriyatrading@gmail.com</span></div></a>
-          <div class="contact-card"><div class="cc-icon">📍</div><div><strong>Our Store</strong><span>Electronics Market, Kuchaman City, Rajasthan</span></div></div>
-          <div class="contact-card"><div class="cc-icon">🕐</div><div><strong>Working Hours</strong><span>Monday – Saturday: 9:00 AM – 7:00 PM</span></div></div>
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;align-items:start">
+
+      <!-- INFO -->
+      <div>
+        <h3 style="font-size:1.5rem;font-weight:800;color:#0d2137;margin-bottom:.4rem">G Tech CCTV Solutions</h3>
+        <p style="color:#1a73e8;font-weight:600;margin-bottom:1.5rem">Your Trusted Security Partner</p>
+        <p style="color:#666;margin-bottom:2rem;line-height:1.7">We're here to help you find the right security solution. Call, WhatsApp, or fill the form — we respond within 24 hours.</p>
+        <div style="display:flex;flex-direction:column;gap:.75rem;margin-bottom:1.5rem">
+          <a href="tel:+918890977017" style="display:flex;align-items:center;gap:.85rem;padding:1rem 1.25rem;background:#fff;border:1.5px solid #ddd;border-radius:10px;text-decoration:none;color:#222;transition:border-color .2s">
+            <div style="width:42px;height:42px;background:#e8f0fe;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">📞</div>
+            <div><strong style="display:block;font-size:.875rem">Phone / WhatsApp</strong><span style="font-size:.85rem;color:#666">+91 8890977017</span></div>
+          </a>
+          <a href="mailto:Guleriyatrading@gmail.com" style="display:flex;align-items:center;gap:.85rem;padding:1rem 1.25rem;background:#fff;border:1.5px solid #ddd;border-radius:10px;text-decoration:none;color:#222">
+            <div style="width:42px;height:42px;background:#e8f0fe;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">📧</div>
+            <div><strong style="display:block;font-size:.875rem">Email</strong><span style="font-size:.85rem;color:#666">Guleriyatrading@gmail.com</span></div>
+          </a>
+          <div style="display:flex;align-items:center;gap:.85rem;padding:1rem 1.25rem;background:#fff;border:1.5px solid #ddd;border-radius:10px">
+            <div style="width:42px;height:42px;background:#e8f0fe;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">📍</div>
+            <div><strong style="display:block;font-size:.875rem">Location</strong><span style="font-size:.85rem;color:#666">Electronics Market, Kuchaman City, Rajasthan</span></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:.85rem;padding:1rem 1.25rem;background:#fff;border:1.5px solid #ddd;border-radius:10px">
+            <div style="width:42px;height:42px;background:#e8f0fe;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">🕐</div>
+            <div><strong style="display:block;font-size:.875rem">Working Hours</strong><span style="font-size:.85rem;color:#666">Monday to Saturday — 9:00 AM to 7:00 PM</span></div>
+          </div>
         </div>
-        <img src="install_2.jpg" alt="CCTV Installation" style="width:100%;height:200px;object-fit:cover;border-radius:12px;margin-top:.5rem;"/>
+        <img src="install_2.jpg" alt="CCTV Installation" style="width:100%;height:190px;object-fit:cover;border-radius:10px"/>
       </div>
-      <div class="contact-form-col">
-        <div class="form-card" id="formCard">
-          <h3>Request a Free Quote</h3>
-          <p style="color:var(--muted);font-size:.9rem;margin-bottom:1.5rem;">Fill in your details — we'll call you back within 24 hours.</p>
-          <div class="form-row">
-            <div class="form-group"><label>Full Name *</label><input type="text" id="cName" placeholder="Your name"/></div>
-            <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX"/></div>
+
+      <!-- FORM -->
+      <div style="background:#fff;border-radius:12px;padding:2.25rem;box-shadow:0 4px 24px rgba(0,0,0,.09)" id="formCard">
+        <h3 style="font-family:'Kumbh Sans',sans-serif;font-size:1.35rem;font-weight:800;color:#0d2137;margin-bottom:.3rem">Request a Free Quote</h3>
+        <p style="color:#666;font-size:.88rem;margin-bottom:1.5rem">Fill in your details — we'll call you back within 24 hours.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+          <div style="margin-bottom:1.1rem">
+            <label style="display:block;font-size:.78rem;font-weight:700;color:#666;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.05em">Full Name *</label>
+            <input type="text" id="cName" placeholder="Your name" style="width:100%;padding:.78rem 1rem;background:#f4f7fb;border:1.5px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem;color:#222;outline:none"/>
           </div>
-          <div class="form-group"><label>City / Area *</label><input type="text" id="cCity" placeholder="Your city or area"/></div>
-          <div class="form-group"><label>Property Type</label>
-            <select id="cType"><option value="">Select type</option><option>Home / Residence</option><option>Shop / Retail</option><option>Office</option><option>Factory / Warehouse</option><option>School / College</option><option>Other</option></select>
+          <div style="margin-bottom:1.1rem">
+            <label style="display:block;font-size:.78rem;font-weight:700;color:#666;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.05em">Phone *</label>
+            <input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX" style="width:100%;padding:.78rem 1rem;background:#f4f7fb;border:1.5px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem;color:#222;outline:none"/>
           </div>
-          <div class="form-group"><label>How many cameras needed?</label>
-            <select id="cCount"><option value="">Not sure yet</option><option>1–2 cameras</option><option>3–4 cameras</option><option>5–8 cameras</option><option>8+ cameras</option></select>
-          </div>
-          <div class="form-group"><label>Message</label><textarea id="cMsg" rows="4" placeholder="Tell us about your requirements, budget, or any questions..."></textarea></div>
-          <button class="btn-primary btn-full" onclick="submitContact()">Send My Request 🚀</button>
         </div>
-        <div class="form-success-card" id="formSuccess" style="display:none;">
-          <div class="success-icon">✅</div>
-          <h3>Request Submitted!</h3>
-          <p>Our team will call or WhatsApp you within <strong>24 hours</strong> with a free quote.</p>
-          <a href="products.html" class="btn-primary" style="margin-top:1.5rem;display:inline-block;">Browse Products</a>
+        <div style="margin-bottom:1.1rem">
+          <label style="display:block;font-size:.78rem;font-weight:700;color:#666;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.05em">City / Area</label>
+          <input type="text" id="cCity" placeholder="Your city" style="width:100%;padding:.78rem 1rem;background:#f4f7fb;border:1.5px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem;color:#222;outline:none"/>
         </div>
+        <div style="margin-bottom:1.1rem">
+          <label style="display:block;font-size:.78rem;font-weight:700;color:#666;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.05em">Property Type</label>
+          <select id="cType" style="width:100%;padding:.78rem 1rem;background:#f4f7fb;border:1.5px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem;color:#222;outline:none">
+            <option value="">Select type</option>
+            <option>Home / Residence</option>
+            <option>Shop / Retail</option>
+            <option>Office</option>
+            <option>Factory / Warehouse</option>
+            <option>School / College</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div style="margin-bottom:1.25rem">
+          <label style="display:block;font-size:.78rem;font-weight:700;color:#666;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.05em">Message</label>
+          <textarea id="cMsg" rows="4" placeholder="Your requirements, budget, or any questions..." style="width:100%;padding:.78rem 1rem;background:#f4f7fb;border:1.5px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem;color:#222;outline:none;resize:vertical;min-height:100px"></textarea>
+        </div>
+        <button onclick="submitContact()" class="watch-cart-btn" style="width:100%;justify-content:center;font-size:.95rem">Send My Request 🚀</button>
       </div>
-    </div>
-  </div>
-</section>
 
-<section class="section-pad" style="background:var(--bg2);padding-top:0;">
-  <div class="container">
-    <div class="section-head"><div class="eyebrow">FAQs</div><h2>Frequently Asked Questions</h2></div>
-    <div class="faq-grid">
-      <div class="faq-item"><h4>Do you provide installation?</h4><p>Yes! Our certified technicians handle complete installation. We cover Kuchaman City and surrounding areas in Rajasthan.</p></div>
-      <div class="faq-item"><h4>What warranty do you offer?</h4><p>All cameras and DVRs come with 1-year manufacturer warranty. We offer free support and repair during this period.</p></div>
-      <div class="faq-item"><h4>Can I view cameras on my phone?</h4><p>Yes! All systems support live viewing via free mobile apps — works on both Android and iPhone.</p></div>
-      <div class="faq-item"><h4>How long does installation take?</h4><p>A 4-camera home setup takes 3–4 hours. Larger installations may take a full day. We schedule at your convenience.</p></div>
-      <div class="faq-item"><h4>Do you offer bulk discounts?</h4><p>Yes! Orders of 8+ cameras get special pricing. Contact us directly for a custom business quote.</p></div>
-      <div class="faq-item"><h4>Which brands do you carry?</h4><p>We stock Hikvision, Dahua, CP Plus and more — all 100% original with valid Indian warranty cards.</p></div>
-    </div>
-  </div>
-</section>
+      <div id="formSuccess" style="display:none;background:#fff;border-radius:12px;padding:3rem 2rem;text-align:center;box-shadow:0 4px 24px rgba(0,0,0,.09)">
+        <div style="font-size:3.5rem;margin-bottom:1rem">✅</div>
+        <h3 style="font-size:1.5rem;font-weight:800;color:#0d2137;margin-bottom:.5rem">Request Submitted!</h3>
+        <p style="color:#666">Our team will call or WhatsApp you within <strong>24 hours</strong>. Thank you!</p>
+        <a href="products.html" class="watch-cart-btn" style="margin-top:1.5rem;display:inline-flex;text-decoration:none">Browse Products</a>
+      </div>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand"><div class="footer-logo"><svg width="28" height="28" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><circle cx="18" cy="18" r="10" stroke="#38bdf8" stroke-width="1.8"/><circle cx="18" cy="18" r="4" fill="#38bdf8"/></svg><div><span class="fl-main">G Tech</span><span class="fl-sub">CCTV Solutions</span></div></div><p>Professional CCTV solutions for homes and businesses across Rajasthan.</p></div>
-      <div class="footer-links"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Shop Online</a><a href="contact.html">Contact Us</a></div>
-      <div class="footer-links"><h4>Services</h4><a href="services.html">CCTV Installation</a><a href="services.html">IP Camera</a><a href="services.html">Video Door Phone</a><a href="services.html">Access Control</a></div>
-      <div class="footer-contact"><h4>Contact</h4><p>📞 <a href="tel:+918890977017">8890977017</a></p><p>📧 Guleriyatrading@gmail.com</p><p>📍 Kuchaman City, Rajasthan</p><p>🕐 Mon–Sat: 9am – 7pm</p></div>
     </div>
-    <div class="footer-bottom"><p>© 2024 G Tech CCTV Solutions. All rights reserved.</p></div>
   </div>
+</div>
+
+<!-- FAQ -->
+<div style="padding:4rem 0;background:#fff">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem">
+      <div style="font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1a73e8;margin-bottom:.5rem">FAQs</div>
+      <h2 style="font-size:2rem;font-weight:800;color:#0d2137">Frequently Asked Questions</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem;max-width:900px;margin:0 auto">
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">Can I watch cameras on my phone?</h4><p style="font-size:.875rem;color:#666">Yes, all our IP and HD camera systems support live viewing on Android and iOS via a secure free app.</p></div>
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">Do you provide warranty?</h4><p style="font-size:.875rem;color:#666">Yes — 1 year manufacturer warranty on all products plus post-installation support.</p></div>
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">What is AMC?</h4><p style="font-size:.875rem;color:#666">Annual Maintenance Contract includes regular health checks and servicing to prevent sudden failures.</p></div>
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">How long does installation take?</h4><p style="font-size:.875rem;color:#666">A 4-camera home setup takes 3–4 hours. Larger installations may take a full day.</p></div>
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">Do you offer free site surveys?</h4><p style="font-size:.875rem;color:#666">Yes! Our experts visit your site and recommend the best camera placement — completely free.</p></div>
+      <div style="background:#fafafa;border:1.5px solid #ddd;border-radius:10px;padding:1.5rem"><h4 style="font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:#0d2137">Which brands do you stock?</h4><p style="font-size:.875rem;color:#666">Hikvision, CP Plus, Dahua — all 100% original with valid Indian warranty cards.</p></div>
+    </div>
+  </div>
+</div>
+
+<footer class="custom-footer">
+  <div class="footer-top container">
+    <div class="footer-col"><h4>G Tech CCTV</h4><p>Your Trusted Security Partner in Rajasthan.</p><div class="social-icons"><a href="#" class="icons facebook"><i class="fab fa-facebook-f"></i></a><a href="#" class="icons instagram"><i class="fab fa-instagram"></i></a><a href="https://wa.me/918890977017" class="icons whatsapp"><i class="fab fa-whatsapp"></i></a></div></div>
+    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div class="footer-col contact-us"><h4>Contact</h4><a href="tel:+918890977017"><i class="fa fa-phone"></i>+91 8890977017</a><a href="mailto:Guleriyatrading@gmail.com"><i class="fa fa-envelope"></i>Guleriyatrading@gmail.com</a><a><i class="fa fa-location-dot"></i>Kuchaman City, Rajasthan</a><a><i class="fa fa-clock"></i>Mon–Sat: 9am – 7pm</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2024 G Tech CCTV Solutions. All rights reserved.</p></div>
 </footer>
-<script src="products-data.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
